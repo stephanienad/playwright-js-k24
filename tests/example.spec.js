@@ -1,7 +1,7 @@
 // @ts-check
 import { test, expect } from '@playwright/test';
 
-// Kunjungi halaman web berikut https://recruitment.apotek-k24.com/
+//1 Kunjungi halaman web berikut https://recruitment.apotek-k24.com/
 test('success open k-24 recruitment homepage', async ({page}) => {
   await page.goto('https://recruitment.apotek-k24.com/');
   //assert header
